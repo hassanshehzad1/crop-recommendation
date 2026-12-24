@@ -10,7 +10,13 @@ This project implements and compares multiple machine learning models for crop r
 
 | Name | Roll number | Role |
 |------|-------------|------|
-|      |             |      |
+| Hassan Shehzad | 242370098 | Solo project, all phases |
+
+## Dataset
+
+Dataset: Crop Recommendation Dataset by Atharva Ingle (Kaggle)
+URL: https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
+License: Apache License 2.0 (as shown on the Kaggle dataset page)
 
 ## Setup
 
@@ -28,7 +34,7 @@ This project implements and compares multiple machine learning models for crop r
    ```
 
 3. Download the dataset:
-   - Visit the Kaggle dataset page: https://www.kaggle.com/datasets/akashramko/crop-recommendation-dataset
+   - Visit the Kaggle dataset page: https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
    - Download the dataset file
    - Save it as `data/Crop_recommendation.csv`
 
@@ -44,6 +50,7 @@ crop-recommendation/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml          # CI/CD configuration
+├── .githubworkflows/       # CI/CD configuration (backup)
 ├── app/
 │   └── app.py              # Streamlit web application
 ├── data/
@@ -129,8 +136,8 @@ To be filled after model training and evaluation.
 
 ## AI Usage Disclosure
 
-See [AI_USAGE_LOG.md](AI_USAGE_LOG.md) for details on AI tool usage during development.
+See AI_USAGE_LOG.md for every AI tool used in this project.
 
 ## References
 
-- Dataset: [Crop Recommendation Dataset](https://www.kaggle.com/datasets/akashramko/crop-recommendation-dataset) on Kaggle
+- Dataset: [Crop Recommendation Dataset](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset) on Kaggle
