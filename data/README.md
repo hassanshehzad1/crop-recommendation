@@ -19,6 +19,9 @@ The final path should be: `data/Crop_recommendation.csv`
 - **Task**: Multi-class classification (22 crop classes)
 - **Features**: 7 numeric features (N, P, K, temperature, humidity, ph, rainfall)
 - **Target**: Crop label
+- **Rows**: 2,200 (100 samples per crop)
+- **Columns**: 8 (7 features + 1 target)
+- **License**: Public domain / CC0 (refer to Kaggle dataset page for specific terms)
 
 ## Notes
 
