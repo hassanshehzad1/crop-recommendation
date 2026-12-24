@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+streamlit
+jupyter
+pytest
+ruff
