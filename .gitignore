@@ -33,6 +33,7 @@ ENV/
 
 # Data files
 data/*.csv
+data/processed/*.npz
 !data/README.md
 
 # IDE
