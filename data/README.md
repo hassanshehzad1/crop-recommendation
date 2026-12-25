@@ -24,3 +24,4 @@ The final path should be: `data/Crop_recommendation.csv`
 
 - The dataset files (`*.csv`) are ignored by git to prevent committing large data files
 - Ensure the dataset is downloaded before running any notebooks or scripts
+- EDA notebook (`notebooks/01_eda.ipynb`) explores the dataset and generates figures in `reports/figures/`
